@@ -1,0 +1,12 @@
+# ISS E-Ink Display requirements
+
+# Telemetry
+lightstreamer-client-lib>=1.3.0
+python-dotenv>=1.0.0
+
+# Display rendering
+Pillow>=10.0.0
+
+# Hardware (Pi only — comment out for dev on non-Pi)
+RPi.GPIO>=0.7.1
+spidev>=3.6

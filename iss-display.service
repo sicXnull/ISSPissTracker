@@ -1,0 +1,17 @@
+[Unit]
+Description=ISS Piss Tracker — E-Ink Display
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/iss-eink
+ExecStart=/home/pi/iss-eink/venv/bin/python iss_display.py
+Restart=on-failure
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
